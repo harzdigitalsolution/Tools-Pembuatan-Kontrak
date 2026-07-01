@@ -1,0 +1,6 @@
+TOOLS PEMBUATAN KONTRAK — HARZCORP (PWA, install di HP & PC)
+Aplikasi jalan OFFLINE. Agar bisa di-INSTALL (punya ikon sendiri), file-file ini
+dibuka lewat ALAMAT WEB (URL). Cara gratis termudah = GitHub Pages.
+Lihat: "PANDUAN-GitHub-Pages-Tools-Kontrak.md"
+Isi folder: index.html, manifest.webmanifest, service-worker.js, icon-*.png, .nojekyll
+HARZCORP - harzdigitalsolution@gmail.com - IG @harz.digital

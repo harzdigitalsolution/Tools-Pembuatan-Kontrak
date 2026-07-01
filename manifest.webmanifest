@@ -1,0 +1,14 @@
+{
+  "name": "Tools Pembuatan Kontrak — HARZCORP",
+  "short_name": "Tools Kontrak",
+  "description": "Buat kontrak kerja & perjanjian: banyak template & font, unduh PDF & Word, autosave.",
+  "lang": "id", "start_url": ".", "scope": ".",
+  "display": "standalone", "orientation": "portrait-primary",
+  "background_color": "#eceae6", "theme_color": "#16181d",
+  "categories": ["business","productivity","utilities"],
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
